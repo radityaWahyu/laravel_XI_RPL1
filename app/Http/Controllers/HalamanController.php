@@ -10,4 +10,14 @@ class HalamanController extends Controller
     {
         return view('halaman_satu');
     }
+
+    public function halamanKedua()
+    {
+        return view('halaman_dua');
+    }
+
+    public function tampilForm()
+    {
+        return view('halaman_form');
+    }
 }

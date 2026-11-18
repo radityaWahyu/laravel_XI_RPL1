@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\HalamanController;
+use App\Http\Controllers\PostController;
 use Illuminate\Support\Facades\Route;
 
 // Route::get('/', function () {
@@ -14,3 +15,7 @@ use Illuminate\Support\Facades\Route;
 // });
 
 Route::get("/", [HalamanController::class, "halamanPertama"]);
+Route::get("/halaman_dua", [HalamanController::class, "halamanKedua"]);
+
+
+Route::resource('/posts', PostController::class);
